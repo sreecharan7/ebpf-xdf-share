@@ -29,8 +29,7 @@ struct app_state {
 
 static int bump_memlock(void)
 {
-    struct rlimit r        return XDP_DROP;
-lim = {
+    struct rlimit rlim = {
         .rlim_cur = RLIM_INFINITY,
         .rlim_max = RLIM_INFINITY,
     };
