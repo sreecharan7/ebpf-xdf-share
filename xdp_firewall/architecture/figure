@@ -1,0 +1,11 @@
+----xdp level-----
+
+Packet arrives
+   ↓
+Check LPM_TRIE
+   ↓
+If match → get rule ID
+   ↓
+Lookup rule details in another map
+   ↓
+Decide drop/pass
